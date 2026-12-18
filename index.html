@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Warung RFD — Revalita Food & Drink</title>
+<meta name="description" content="Pesan ayam geprek, seblak prasmanan, dan minuman segar Warung RFD. Ambil di tempat atau diantar, pantau pesanan secara langsung.">
+<meta name="theme-color" content="#FAF6EF">
+<meta property="og:title" content="Warung RFD — Revalita Food & Drink">
+<meta property="og:description" content="Pesan online, ambil di tempat atau diantar.">
+<meta property="og:image" content="img/hero.webp">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/ikon-apple.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://script.google.com">
+<link rel="preconnect" href="https://script.googleusercontent.com" crossorigin>
+<link rel="preload" href="fonts/playfair.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/dmsans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/config.js"></script>
+<script>
+  // Permintaan data dimulai sebelum skrip lain selesai diunduh
+  (function () { var u = (window.APP_CONFIG || {}).GAS_URL || '', h = location.hash; if (/^https:\/\/script\.google\.com\//.test(u) && !/^#\/?(admin|kasir|kurir)/.test(h)) { window.__boot = fetch(u + '?a=boot').then(function (r) { return r.json(); }); window.__boot.catch(function () { }); } })();
+</script>
+<script defer src="js/ikon.js"></script>
+<script defer src="js/inti.js"></script>
+<script defer src="js/publik.js"></script>
+</head>
+<body>
+<a class="lewati" href="#app" onclick="event.preventDefault();document.getElementById('app').focus()">Langsung ke isi</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="bentuk-hero" clipPathUnits="objectBoundingBox"><path d="M.21 0C.2.1.15.16.09.24C-.01.37-.03.56.05.71C.13.87.28.97.46 1H1V0Z"/></clipPath></defs></svg>
+<div class="luring" id="luring" role="status" hidden>Anda sedang offline. Keranjang tetap tersimpan.</div>
+<header class="nav" id="nav"></header>
+<main id="app" tabindex="-1" style="outline:0"></main>
+<footer class="kaki" id="kaki"></footer>
+<noscript><p style="padding:40px;text-align:center">Aktifkan JavaScript untuk memesan di Warung RFD.</p></noscript>
+</body>
+</html>
